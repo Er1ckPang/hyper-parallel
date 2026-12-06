@@ -1,0 +1,38 @@
+{
+  "loss": {
+    "count": 100,
+    "positive": 19,
+    "negative": 61,
+    "zero": 20,
+    "signed_mean": -0.00035423899720955277,
+    "signed_median": -0.00013478842089043042,
+    "std_population": 0.0006449410468430751,
+    "minimum": -0.0028969863516028482,
+    "maximum": 0.001858272697958796,
+    "sign_changes_ignoring_zeros": 26
+  },
+  "grad_norm_pre_clip": {
+    "count": 100,
+    "positive": 41,
+    "negative": 40,
+    "zero": 19,
+    "signed_mean": 0.0013698267936706544,
+    "signed_median": 0.0,
+    "std_population": 0.02857779243993574,
+    "minimum": -0.10185432434082031,
+    "maximum": 0.10912871360778809,
+    "sign_changes_ignoring_zeros": 36
+  },
+  "tp2cp2_grad_norm": {
+    "count": 10,
+    "positive": 1,
+    "negative": 8,
+    "zero": 1,
+    "signed_mean": -0.015665149688720702,
+    "signed_median": -0.003756284713745117,
+    "std_population": 0.03028668931676452,
+    "minimum": -0.10215902328491211,
+    "maximum": 0.003136157989501953,
+    "sign_changes_ignoring_zeros": 2
+  }
+}
